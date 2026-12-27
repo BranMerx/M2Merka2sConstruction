@@ -1,5 +1,5 @@
 import "../components/ServiceCard/Services.css";
-import logo from "../assets/logo/M2 Merka2s Construction Logo.png";
+{/*import logo from "../assets/logo/M2 Merka2s Construction Logo.png";*/}
 
 function Services() {
     const indoor_services = [
