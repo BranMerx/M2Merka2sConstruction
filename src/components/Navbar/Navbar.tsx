@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { NavLink } from "react-router-dom";
 import "./Navbar.css";
+import logo from '../../assets/logo/M2 Merka2s Construction Logo.png';
 
 function Navbar() {
     const [menuOpen, setMenuOpen] = useState(false);
@@ -13,8 +14,16 @@ function Navbar() {
         <header className="navbar">
             <div className="navbar-logo">
                 <NavLink to="/" onClick={closeMenu}>
-                    M2 Merka2s Construction
+                    <img
+                        src={logo}
+                        alt="M2 Merka2s Construction Logo"
+                        className="navbar-logo-img"
+                    />
                 </NavLink>
+            </div>
+
+            <div className="navbar-title">
+                <span>M2 Merka2s Construction</span>
             </div>
 
             <button
@@ -30,18 +39,12 @@ function Navbar() {
 
             <nav className={menuOpen ? "nav-open" : ""}>
                 <ul className="navbar-links">
+                    
                     <li>
                         <NavLink to="/" onClick={closeMenu}>
                             Home
                         </NavLink>
                     </li>
-
-                    <li>
-                        <NavLink to="/about" onClick={closeMenu}>
-                            About
-                        </NavLink>
-                    </li>
-
                     <li>
                         <NavLink to="/services" onClick={closeMenu}>
                             Services

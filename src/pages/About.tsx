@@ -34,7 +34,7 @@ function About() {
                         up an appointment to discuss the project, associated
                         costs, and desired results.
                     </p>
-                    <div className = "Working-image">
+                    <div className = "working-image">
                         <img
                             src={Working_Progress}
                             alt = "Working in progress"

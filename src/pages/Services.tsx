@@ -26,12 +26,6 @@ function Services() {
         <div className="services-container">
             <h1>List of Common Services Provided:</h1>
 
-            <img
-                src={logo}
-                alt="Company Logo"
-                className="services-logo"
-            />
-
             <div className="services-lists">
                 <div className="service-list">
                     <h2>Indoor Services</h2>
